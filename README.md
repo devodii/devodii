@@ -9,12 +9,11 @@ I build on Stellar. Mostly developer tools, SDKs and infrastructure for people s
 - Shipping small tools for Soroban builders in public
 
 ### Built on Stellar 🚀
+- 📬 [pub402](https://devodii.github.io/pub402/) - An x402-gated ActivityPub inbox on Stellar. Trusted senders message free, strangers and agents pay postage
+- 🔭 [HackProof](https://hackproof-six.vercel.app) - Everything built at HackMeridian 2026, reconstructed from the Stellar testnet and public repos
 - 🤖 [Stellar Harness](https://stellarharness.xyz) - An ops agent that finds and fixes problems on Stellar
 - 💳 [Stellar Tools](https://stellartools.dev) - Stripe-style billing and subscriptions for Stellar and Soroban
-- 📬 [pub402](https://devodii.github.io/pub402/) - An x402-gated ActivityPub inbox on Stellar. Trusted senders message free, strangers and agents pay postage
 - 🔌 [Better SCF](https://chromewebstore.google.com/detail/better-scf/iihglmidmncjgiieeelhbnfejlacacci) - Chrome extension that upgrades the SCF site for reviewers, with review tools and an AI assistant
-- 🔭 [HackProof](https://hackproof-six.vercel.app) - Everything built at HackMeridian 2026, reconstructed from the Stellar testnet and public repos
-- 📈 [SoroShares](https://soroshares.vercel.app) - Tokenized IPO shares on Stellar, bringing public offerings onchain
 
 ### Other projects 📌
 - 🎓 [Uniport Life](https://uniport.life) - A school-life simulator of the University of Port Harcourt you can explore as a student of any course
