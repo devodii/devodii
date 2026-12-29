@@ -2,7 +2,7 @@
 
 I build on Stellar. Mostly developer tools, SDKs and infrastructure for people shipping on Soroban.
 
-20, based in Nigeria. SCF awardee and SCF Pathfinder.
+20, based in Nigeria. Stellar Pilot (soon).
 
 ### Now 🔬
 - Tinkering with Blood and what it could look like on Soroban
