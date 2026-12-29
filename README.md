@@ -17,6 +17,7 @@ I build on Stellar. Mostly developer tools, SDKs and infrastructure for people s
 - 📈 [SoroShares](https://soroshares.vercel.app) - Tokenized IPO shares on Stellar, bringing public offerings onchain
 
 ### Other projects 📌
+- 🎓 [Uniport Life](https://uniport.life) - A school-life simulator of the University of Port Harcourt you can explore as a student of any course, played by 815+ people
 - 💸 [PayKit SDK](https://usepaykit.dev) - One TypeScript API for multiple payment providers like Stripe and PayPal
 - 🔮 [TarotMaster](https://tarotmaster.ai) - AI powered tarot and astrology on mobile, web and Chrome
 - 🧩 [50kb.lol](https://50kb.lol/) - An opinionated image compressor that forces images under 50kb across formats
@@ -28,7 +29,6 @@ TypeScript, React/Next.js, Rust (Soroban), Node.js, ORMs (Drizzle, Prisma), Pyth
 - [Locked in with friends over the holidays to ship v1 of Stellar Tools](https://www.linkedin.com/posts/emmanuelodii_were-locked-in-for-10-days-to-simplify-payments-activity-7406998650612137986--biI)
 - [120k+ reads on my article about the end of React useState](https://medium.com/@emmanuelodii80/bye-bye-usestate-useeffect-revolutionizing-react-development-d91f95891adb)
 - [550k+ impressions on a post about my workspace at 17](https://www.linkedin.com/feed/update/urn:li:activity:7198706499324416000/)
-- [Why I built 50kb.lol after my school required images under 50kb](https://medium.com/@emmanuelodii80/my-university-built-an-online-form-student-couldnt-actually-use-6c1e49554f55)
 
 ### Around the web 🧭
 - [Website](https://odii.site)
