@@ -11,7 +11,7 @@ I build on Stellar. Mostly developer tools, SDKs and infrastructure for people s
 ### Built on Stellar 🚀
 - 🤖 [Stellar Harness](https://stellarharness.xyz) - An ops agent that finds and fixes problems on Stellar
 - 💳 [Stellar Tools](https://stellartools.dev) - Stripe-style billing and subscriptions for Stellar and Soroban
-- ⚛️ [SoroKit](https://www.sorokit.xyz/) - React/Next.js SDK for Stellar and Soroban, with typed hooks and codegen from contract specs
+- 📬 [pub402](https://devodii.github.io/pub402/) - An x402-gated ActivityPub inbox on Stellar. Trusted senders message free, strangers and agents pay postage
 - 🔌 [Better SCF](https://chromewebstore.google.com/detail/better-scf/iihglmidmncjgiieeelhbnfejlacacci) - Chrome extension that upgrades the SCF site for reviewers, with review tools and an AI assistant
 - 🔭 [HackProof](https://hackproof-six.vercel.app) - Everything built at HackMeridian 2026, reconstructed from the Stellar testnet and public repos
 - 📈 [SoroShares](https://soroshares.vercel.app) - Tokenized IPO shares on Stellar, bringing public offerings onchain
