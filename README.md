@@ -17,7 +17,7 @@ I build on Stellar. Mostly developer tools, SDKs and infrastructure for people s
 - 📈 [SoroShares](https://soroshares.vercel.app) - Tokenized IPO shares on Stellar, bringing public offerings onchain
 
 ### Other projects 📌
-- 🎓 [Uniport Life](https://uniport.life) - A school-life simulator of the University of Port Harcourt you can explore as a student of any course, played by 815+ people
+- 🎓 [Uniport Life](https://uniport.life) - A school-life simulator of the University of Port Harcourt you can explore as a student of any course
 - 💸 [PayKit SDK](https://usepaykit.dev) - One TypeScript API for multiple payment providers like Stripe and PayPal
 - 🔮 [TarotMaster](https://tarotmaster.ai) - AI powered tarot and astrology on mobile, web and Chrome
 - 🧩 [50kb.lol](https://50kb.lol/) - An opinionated image compressor that forces images under 50kb across formats
